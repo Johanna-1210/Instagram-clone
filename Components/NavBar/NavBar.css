@@ -1,0 +1,50 @@
+/* Main navbar container */
+.NavBar_barContent {
+  width: 100%;
+  height: 60px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dbdbdb;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Instagram logo */
+.NavBar_barContent img:first-child {
+  cursor: pointer;
+}
+
+/* Search bar */
+.NavBar_searchBar {
+  width: 215px;
+  height: 30px;
+  border: 1px solid #dbdbdb;
+  border-radius: 6px;
+  padding: 5px 10px;
+  background-color: #efefef;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Icons container */
+.NavBar_icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* All navbar icons */
+.NavBar_img {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  object-fit: contain;
+}
+
+/* Avatar (profile image) */
+.NavBar_img.MuiAvatar-root {
+  width: 24px;
+  height: 24px;
+}

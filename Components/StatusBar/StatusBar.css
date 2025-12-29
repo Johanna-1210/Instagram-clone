@@ -1,0 +1,34 @@
+/* Outer container */
+.statusbar_container {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  padding: 15px 10px;
+  display: flex;              /* KEY: horizontal layout */
+  gap: 20px;                  /* space between stories */
+  overflow-x: auto;           /* scroll if more stories */
+}
+
+/* Each status (avatar + name) */
+.status {
+  display: flex;
+  flex-direction: column;     /* avatar on top, text below */
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Avatar (story circle) */
+.statusbar_status {
+  width: 56px !important;
+  height: 56px !important;
+  border: 2px solid #e1306c;   /* Instagram pink border */
+  padding: 2px;
+}
+
+/* Username text */
+.statusbar_text {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #262626;
+}
